@@ -11,7 +11,7 @@ analysis, fabrication, and validation, as the course develops.
 
 ## Project summary
 
-A convertible drone that switches between X Frame and the Dead Cat Frame designed for cinematic long range flights. The drone will take off in flight mode utilizing the X Frame's equal torque and efficiency in drone flight to then by a click of a button after seamlessly switch to Cinematography mode and convert into a Dead Cat Frame and start the recording. 
+A convertible drone that switches between X Frame and the Dead Cat Frame designed for cinematic long range flights. The drone will take off in flight mode utilizing the X Frame's equal torque and efficiency in drone flight to then seamlessly switch to Cinematography mode by a click of a button and convert into a Dead Cat Frame and start the recording. 
 
 ## What's in this repository right now
 
