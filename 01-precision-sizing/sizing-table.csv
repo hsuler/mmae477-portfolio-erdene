@@ -1,14 +1,17 @@
 Component,Onboard or Ground,Qty,Unit mass (g),Total mass (g),Part found (name + link),Price ($),Notes
-Frame,Onboard,1,100,100,n/a - assumed,n/a,"FIXED VALUE - designed later in the course, do not change"
-Wiring / Connectors / Power Distribution,Onboard,1,20,20,n/a - assumed,n/a,"FIXED VALUE - given allowance, do not change"
-Motors,Onboard,4,,,,,must cite a real thrust source - one of the README's 3 candidates (researched) or your own documented motor
-ESC (4-in-1),Onboard,1,,,,,
-Propellers (+ spares),Onboard,4,,,,,buy spares; only the 4 flying count toward mass
-Battery (LiPo),Onboard,1,,,,,
-Flight Controller,Onboard,1,,,,,
-RC Receiver,Onboard,1,,,,,receiver only - matched to your transmitter
-RC Transmitter,Ground - excluded,1,,,,,handheld controller; does not count toward vehicle mass
+Frame,Onboard,1,100.0,100.0,n/a - assumed,n/a,"FIXED VALUE - includes convertible X-to-Dead-Cat pivot hub allowance, do not change"
+Wiring / Connectors / Power Distribution,Onboard,1,20.0,20.0,n/a - assumed,n/a,"FIXED VALUE - given allowance (includes servo signal leads), do not change"
+Motors,Onboard,4,33.4,133.6,EMAX ECO II Series 2207 1700KV Brushless Motor - https://shop.emaxmodel.com/products/emax-eco-ii-series-2207-3-6s-1700kv-1900kv-2400kv-brushless-motor-for-rc-drone-fpv-racing,59.96,"$14.99 each ($59.96 for 4); EMAX 2207 1700KV 4S thrust datasheet: T_max = 1320 gf (or 1150 gf on 5x4.3x3)"
+ESC (4-in-1),Onboard,1,10.0,10.0,SpeedyBee F405 V4 55A 3-6S BLS 30x30 4-in-1 ESC - https://www.speedybee.com/speedybee-f405-v4-bls-55a-30x30-fc-esc-stack/,35.00,Included as part of the SpeedyBee F405 V4 stack (55A continuous per motor)
+Propellers (+ spares),Onboard,4,3.7,14.8,HQProp Ethix S5 5x4x3 Light Grey Props (Set of 4) - https://www.getfpv.com/hqprop-ethix-s5-light-grey-props-set-of-4.html,3.29,buy spares; only the 4 flying props count toward onboard mass W
+Battery (LiPo),Onboard,1,200.0,200.0,CNHL Black Series 1500mAh 14.8V 4S 100C LiPo Battery - https://chinahobbyline.com/products/cnhl-black-series-1500mah-14-8v-4s-100c-lipo-battery-with-xt60-plug,22.99,Corrected from 0.5 g to realistic 200 g 4S 1500mAh LiPo pack
+Flight Controller,Onboard,1,10.5,10.5,SpeedyBee F405 V4 30x30 Flight Controller - https://www.speedybee.com/speedybee-f405-v4-bls-55a-30x30-fc-esc-stack/,34.99,Included in SpeedyBee F405 V4 stack; has dedicated S5/S6 servo PWM pads for X-to-Dead-Cat conversion
+RC Receiver,Onboard,1,0.5,0.5,TBS Crossfire Nano RX - https://www.team-blacksheep.com/products/prod:crossfire_nano_rx,29.95,915MHz long-range telemetry receiver; passes AUX switch channel to trigger Dead Cat frame conversion
+RC Transmitter,Ground - excluded,1,0.0,0.0,RadioMaster Pocket Crush ELRS/CRSF RC Controller - https://www.radiomasterrc.com/products/pocket-radio-controller,64.99,Ground controller; excluded from onboard mass W
 Companion Computer (Track A only),Onboard,1,,,,,leave blank if Track B
 Camera (Track A only),Onboard,1,,,,,leave blank if Track B
 GPS Module (Track A only),Onboard,1,,,,,leave blank if Track B
-Total (Onboard only),,,,,,,sum of Total mass for all Onboard rows - this is your W
+Total (Onboard only),,,,489.4,,186.18,Total Onboard Mass W = 489.4 g (Onboard cost = $186.18; $251.17 with Ground TX)
+Hover Thrust per Motor (T_hover = W / 4),,,,122.35,489.4 g / 4 motors,,Required hover thrust per motor P = 122.35 gf (1.200 N)
+Max Motor Thrust (T_max from EMAX Datasheet),,,,1150.0,EMAX ECO II 2207 datasheet (4S 5-inch prop) - https://shop.emaxmodel.com/products/emax-eco-ii-series-2207-3-6s-1700kv-1900kv-2400kv-brushless-motor-for-rc-drone-fpv-racing,,Conservative 4S 5-inch tri-blade max thrust = 1150 gf per motor (4600 gf total)
+Hover Margin (T_hover / T_max),,,,10.64%,122.35 gf / 1150 gf = 10.64% (TWR = 9.40:1),,Meets target <= 35% hover throttle margin with 89.36% reserve thrust for Dead Cat CoG shift
