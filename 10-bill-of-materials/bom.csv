@@ -1,13 +1,15 @@
 section,part,qty,unit_price_usd,line_total_usd,mass_g_each,link,key_spec,reason
-buy_now,Motor,4,,,,,,
-buy_now,Propeller (plus spares),,,,,,,
-buy_now,ESC,,,,,,,
-buy_now,Battery,1,,,,,,
-buy_now,Flight controller,1,,,,,mounting pattern:,
-buy_now,Frame fasteners,,,,,,,
-buy_now,Wiring and connectors,,,,,,,
-buy_now,Filament,2,,,,,,
-later,Radio receiver,1,,,,,,
-later,Companion computer,1,,,,,,
-later,Camera,1,,,,,,
-TOTAL,,,,,,,,
+buy_now,Motor,4,$15.99 ,$63.96 ,33.5,https://pyrodrone.com/products/emax-eco-ii-2207-stator-motor-for-5-propeller-racing-and-freestyle-craft-2400kv,2207 2400KV Brushless Motor,High torque and robust N52SH magnets to handle aggressive maneuvers and the shift in Center of Gravity during frame morphing.
+buy_now,Propeller (plus spares),16,$1.12 ,$17.98 ,3.7,https://www.amazon.com/HQProp-Carbonate-Tri-Blade-Durable-Propellers/dp/B0BX9ZKD8M,5x4x3 Tri-Blade (4 sets of 4),"Smooth cinematic handling, responsive top-end power, and plenty of spares for flight testing."
+buy_now,ESC,1,$126.05 ,$126.05 ,22,https://www.readymaderc.com/products/details/86580-speedybee-f405-v5-ox32-55a-30x30-model-aircraft-fc-esc-stack,55A 32-bit 30x30 4-in-1 ESC,High current headroom (65A burst) to prevent thermal overload during heavy transitions and full-throttle climbs.
+buy_now,Battery,1,$36.49 ,$36.49 ,185,https://www.getfpv.com/xilo-1500mah-4s-100c-basher-lipo-battery-xt60.html,4S 1500mAh 100C LiPo with XT60,"Optimal balance of capacity, discharge rate, and weight for a 5-inch freestyle/cinematic craft."
+buy_now,Flight controller,1,Included,$0.00 ,8.1,https://www.readymaderc.com/products/details/86580-speedybee-f405-v5-ox32-55a-30x30-model-aircraft-fc-esc-stack,SpeedyBee F405 30x30 Stack Component,Bundled in stack; features wireless Bluetooth tuning and dedicated S5/S6 servo PWM pads for morphing actuation.
+buy_now,Frame fasteners,1,$0.08 ,$0.82 ,0.018,https://www.readymaderc.com/products/details/rmrc-m3-cap-head-screw-10mm-10pcs,M3 Steel Cap Head Screws (10-pack),High shear strength and secure clamping for structural joints and pivoting arm assemblies.
+buy_now,Wiring and connectors,1,$13.99 ,$13.99 ,30,https://www.amazon.com/TIENFOKOTA-XT60-Male-Female-Power/dp/B0H4TQ7Y1X,14AWG Silicone Wire with XT60 & Capacitor,"Clean power distribution, low resistance, and voltage spike protection during high-draw maneuvers."
+buy_now,Filament,1,$47.99 ,$47.99 ,120,https://us.store.bambulab.com/products/pa6-cf?id=41270316630152,1kg Spool (PA6-CF),"Durable thermoplastic for 3D printing custom chassis plates, pivot hinges, and motor mounts."
+buy_now,Servos (for morphing arms),4,$3.47 ,$13.88 ,9,https://www.amazon.com/Miuzei-Geared-Helicopter-Arduino-Project/dp/B0CP98TZJ2,High-torque metal-gear micro servos for morphing arm pivots,For morphing arm pivots
+buy_now,Power Distribution (Capacitor),1,$1.65 ,$9.99 ,3,https://www.amazon.com/pcs-Panasonic-FM-Capacitors-1000uf/dp/B073YR6LVK,1000uF Low-ESR Capacitor,
+later,Radio receiver,1,$22.99 ,$22.99 ,2.2,https://www.amazon.com/RadioMaster-Receiver-ExpressLRS-Antenna-Transmitter/dp/B0BZY2M4BS,2.4GHz ELRS Nano Receiver,"Low-latency, long-range control link mapped directly to your arm-morphing switch."
+later,Companion computer,1,,,45,,,Will finalize after initial human-piloted flight tests (Track B)
+later,Camera,1,,,15,,,Placeholder for future gimbal camera once flight stability is verified
+TOTAL,,,$241.71 ,$307.28 ,594.1,,,
